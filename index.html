@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="images/shortcut_icon.png" />
+  <title>The Daily Table Bali | Meal Prep Subscription</title>
+  <meta name="description" content="No-choice monthly subscription meal prep service in Bali. Eat right, every day." />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/tailwind-theme.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-earth-50 text-earth-900 antialiased">
+  <section class="tdt-hero">
+    <img
+      src="images/bali-food.png"
+      alt="Fresh healthy meal prep bowls in Bali"
+      class="tdt-hero-img"
+      width="1920"
+      height="1080"
+      fetchpriority="high"
+    />
+    <div class="tdt-hero-overlay" aria-hidden="true"></div>
+    <div class="tdt-hero-content px-4">
+      <p class="tdt-hero-eyebrow">THE DAILY TABLE BALI</p>
+      <h1>Eat Right, Every Day.</h1>
+      <p class="tdt-hero-tagline">
+        Choose your goal, select your days, and let us handle the rest. Seamless meal prep for the community.
+      </p>
+      <a href="configure.html" class="tdt-btn tdt-btn-primary shadow-lg">
+        Start Your Plan
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <section class="tdt-how-section py-20 px-4">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl font-bold text-earth-900 text-center mb-4">How It Works</h2>
+      <p class="text-earth-600 text-center mb-14 max-w-2xl mx-auto">Three simple steps from plan to plate.</p>
+      <div class="grid md:grid-cols-3 gap-8">
+        <article class="tdt-step-card">
+          <div class="tdt-step-icon">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"/></svg>
+          </div>
+          <span class="tdt-step-label">STEP 1</span>
+          <h3>Choose Goal &amp; Days</h3>
+          <p>Select your fitness goal (Lean, Balance, or Bulk) and pick your delivery days (one or more per week).</p>
+        </article>
+        <article class="tdt-step-card">
+          <div class="tdt-step-icon">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <span class="tdt-step-label">STEP 2</span>
+          <h3>We Cook &amp; Portion</h3>
+          <p>Our chefs prepare fresh, nutritious meals daily at our Uluwatu villa, portioned according to your goals.</p>
+        </article>
+        <article class="tdt-step-card">
+          <div class="tdt-step-icon">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h6m-6 4h6m-6 4h6"/></svg>
+          </div>
+          <span class="tdt-step-label">STEP 3</span>
+          <h3>Pickup or GoSend</h3>
+          <p>Pick up your meals for free after your boxing class at our villa, or get them delivered via GoSend.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-20 px-4 bg-earth-50">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl font-bold text-earth-900 text-center mb-4">This Week's Menu</h2>
+      <p class="text-earth-700 text-center mb-16 max-w-2xl mx-auto">
+        Our menu rotates daily with 20-30 fixed meals repeated monthly. Every dish is crafted with fresh, locally-sourced ingredients.
+      </p>
+      <div id="weekly-menu" class="space-y-6"></div>
+      <div class="text-center mt-12">
+        <a href="configure.html" class="tdt-btn tdt-btn-dark shadow-lg">
+          Build Your Plan
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-earth-900 text-earth-100 py-12 px-4">
+    <div class="max-w-6xl mx-auto text-center">
+      <p class="text-fresh-400 font-semibold tracking-widest text-sm mb-4">THE DAILY TABLE BALI</p>
+      <p class="text-earth-300 mb-4">Fresh meal prep for the Uluwatu community</p>
+      <p class="text-earth-400 text-sm">Located at our villa in Uluwatu, Bali</p>
+    </div>
+  </footer>
+
+  <script src="js/menu-data.js"></script>
+  <script>
+    (function () {
+      const container = document.getElementById('weekly-menu');
+      const check = '<svg class="w-4 h-4 text-fresh-600 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>';
+      container.innerHTML = window.TDT_MENU.weeklyMenu
+        .map(
+          (item) => `
+        <div class="bg-white rounded-2xl p-6 md:p-8 shadow-md hover:shadow-lg transition-shadow">
+          <div class="flex flex-col md:flex-row md:items-start gap-6">
+            <div class="md:w-32 flex-shrink-0">
+              <div class="bg-fresh-100 text-fresh-700 px-4 py-2 rounded-full text-center font-semibold capitalize">${item.day}</div>
+            </div>
+            <div class="flex-grow">
+              <h3 class="text-2xl font-bold text-earth-900 mb-2">${item.dish}</h3>
+              <p class="text-earth-700 mb-4">${item.description}</p>
+              <div class="flex flex-wrap gap-4 text-sm">
+                <span class="text-earth-600 flex items-center gap-2">${check} <strong>Protein:</strong> ${item.protein}</span>
+                <span class="text-earth-600 flex items-center gap-2">${check} <strong>Carbs:</strong> ${item.carbs}</span>
+                <span class="text-earth-600 flex items-center gap-2">${check} <strong>Veggies:</strong> ${item.vegetables}</span>
+              </div>
+            </div>
+          </div>
+        </div>`
+        )
+        .join('');
+    })();
+  </script>
+</body>
+</html>

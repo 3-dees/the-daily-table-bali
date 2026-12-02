@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="images/shortcut_icon.png" />
+  <title>Build Your Plan | The Daily Table Bali</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/tailwind-theme.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-earth-50 text-earth-900 antialiased min-h-screen py-12 px-4">
+  <div class="max-w-4xl mx-auto">
+    <div class="mb-8">
+      <a href="index.html" class="inline-flex items-center gap-2 text-earth-600 hover:text-earth-900 mb-4">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+        Back to Home
+      </a>
+      <h1 class="text-4xl font-bold text-earth-900 mb-2">Build Your Plan</h1>
+      <p id="step-label" class="text-earth-700">Step 1 of 5: Select Your Goal</p>
+    </div>
+
+    <div class="mb-8 flex gap-2" id="progress-bar"></div>
+
+    <div class="bg-white rounded-2xl p-8 shadow-lg" id="step-content"></div>
+
+    <div class="flex justify-between mt-8" id="nav-buttons">
+      <button type="button" id="btn-prev" class="tdt-btn-nav tdt-btn-nav-prev">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+        Previous
+      </button>
+      <button type="button" id="btn-next" class="tdt-btn-nav tdt-btn-nav-next">
+        Next
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/menu-data.js"></script>
+  <script src="js/supabase-client.js"></script>
+  <script src="js/configure.js"></script>
+</body>
+</html>
